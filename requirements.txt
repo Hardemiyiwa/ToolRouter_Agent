@@ -1,0 +1,6 @@
+ddgs==9.10.0
+ipython==9.5.0
+langchain_core==1.2.6
+langchain_openai==1.1.6
+langgraph==1.0.5
+python-dotenv==1.2.1
